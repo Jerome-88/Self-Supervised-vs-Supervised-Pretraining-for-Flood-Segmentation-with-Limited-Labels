@@ -1,0 +1,16 @@
+{
+ "run_id": "unet-r18_imagenet_f1_p100_s42",
+ "model": "unet-r18",
+ "init": "imagenet",
+ "fold": 1,
+ "label_frac": 1.0,
+ "seed": 42,
+ "max_steps": 8000,
+ "hparams": {
+  "lr": 0.0013187485350226158,
+  "enc_ratio": 0.1,
+  "wd": 0.005072957033687829,
+  "dice_w": 0.3376568581869797,
+  "decoder": "sedang"
+ }
+}

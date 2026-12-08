@@ -1,0 +1,16 @@
+{
+ "run_id": "dinov2-s_frozen_f1_p10_s42",
+ "model": "dinov2-s",
+ "init": "frozen",
+ "fold": 1,
+ "label_frac": 0.1,
+ "seed": 42,
+ "max_steps": 8000,
+ "hparams": {
+  "lr": 0.0007101875833704106,
+  "enc_ratio": 1.0,
+  "wd": 2.370832074081368e-05,
+  "dice_w": 0.6408615372567249,
+  "decoder": "sedang"
+ }
+}

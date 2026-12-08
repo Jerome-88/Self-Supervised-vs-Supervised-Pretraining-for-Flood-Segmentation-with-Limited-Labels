@@ -1,0 +1,15 @@
+{
+ "fold": 0,
+ "loss_first": -0.5455069166297714,
+ "loss_last": -0.8950574894746145,
+ "emb_std_last": 0.0203177059690157,
+ "loss_ok": true,
+ "std_ok": true,
+ "val_iou_1000_m3": 0.754663374692948,
+ "val_iou_1000_m1": 0.6634391328733115,
+ "finetune_ok": true,
+ "minutes_fold0": 26.08423808415731,
+ "batch": 128,
+ "decision": "lanjut",
+ "note": ""
+}

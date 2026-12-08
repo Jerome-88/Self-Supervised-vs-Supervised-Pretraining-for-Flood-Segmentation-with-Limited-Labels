@@ -1,0 +1,44 @@
+{
+ "run_id": "dinov2-s_frozen_f2_p100_s42",
+ "model": "dinov2-s",
+ "init": "frozen",
+ "checkpoint": "results/app/dinov2-s_frozen_f2_p100_s42_best.pt",
+ "preprocessing": {
+  "resize_long_side": 320,
+  "letterbox": [
+   320,
+   320
+  ],
+  "pad_value": 0,
+  "normalize_mean": [
+   0.485,
+   0.456,
+   0.406
+  ],
+  "normalize_std": [
+   0.229,
+   0.224,
+   0.225
+  ],
+  "color": "RGB"
+ },
+ "threshold": 0.5,
+ "postprocessing": "potong prediksi ke area valid letterbox, resize ke ukuran asli untuk overlay",
+ "dark_threshold": 103.29269097222223,
+ "dark_feature": "rata-rata kanal V (HSV, 0-255) gambar sisi panjang 320",
+ "iou_test_mean": 0.8061111887977049,
+ "iou_test_std": 0.03627995378385476,
+ "iou_day": 0.8530932385813457,
+ "iou_night": 0.7773433719430182,
+ "outputs": {
+  "mask": "sigmoid >= 0.5",
+  "flood_percent": "piksel genangan / piksel valid",
+  "confidence": "rata-rata max(p, 1-p) di piksel valid; ditampilkan sebagai 'keyakinan model', bukan akurasi",
+  "uncertainty_map": "entropi biner -p log p - (1-p) log(1-p)",
+  "is_dark": "brightness < dark_threshold",
+  "attention_map": "hanya untuk dinov2-s"
+ },
+ "warning_night": "Kondisi gelap terdeteksi, akurasi model diperkirakan lebih rendah",
+ "infer_ms_rtx5050": 16.93606799846748,
+ "params_total": 22942337
+}

@@ -1,0 +1,16 @@
+# torch dan torchvision dipasang terpisah (RTX 5050 butuh cu128):
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+segmentation-models-pytorch>=0.6
+lightly>=1.6
+optuna>=4.0
+transformers>=4.40
+scikit-learn
+scikit-image>=0.19
+opencv-python
+numpy
+pandas
+matplotlib
+tqdm
+joblib
+pillow
+ipykernel

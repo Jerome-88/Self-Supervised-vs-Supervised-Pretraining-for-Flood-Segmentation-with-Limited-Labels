@@ -1,0 +1,16 @@
+{
+ "run_id": "unet-r18_scratch_f0_p100_s42",
+ "model": "unet-r18",
+ "init": "scratch",
+ "fold": 0,
+ "label_frac": 1.0,
+ "seed": 42,
+ "max_steps": 8000,
+ "hparams": {
+  "lr": 0.0004407707454584462,
+  "enc_ratio": 1.0,
+  "wd": 0.00010207289951107678,
+  "dice_w": 0.4918373520132985,
+  "decoder": "sedang"
+ }
+}

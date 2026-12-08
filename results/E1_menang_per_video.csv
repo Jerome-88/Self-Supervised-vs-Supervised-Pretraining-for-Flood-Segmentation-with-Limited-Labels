@@ -1,0 +1,9 @@
+label_frac,A,B,A menang,B menang,video
+0.1,M1 U-Net acak,M2 U-Net ImageNet,4,17,21
+0.1,M1 U-Net acak,M3 U-Net BYOL,10,11,21
+0.1,M2 U-Net ImageNet,M3 U-Net BYOL,19,2,21
+0.1,M2 U-Net ImageNet,M4 DINOv2 beku,3,18,21
+1.0,M1 U-Net acak,M2 U-Net ImageNet,5,16,21
+1.0,M1 U-Net acak,M3 U-Net BYOL,3,18,21
+1.0,M2 U-Net ImageNet,M3 U-Net BYOL,17,4,21
+1.0,M2 U-Net ImageNet,M4 DINOv2 beku,4,17,21

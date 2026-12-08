@@ -1,0 +1,16 @@
+{
+ "run_id": "rf-slic_none_f0_p100_s42",
+ "model": "rf-slic",
+ "init": "none",
+ "fold": 0,
+ "label_frac": 1.0,
+ "seed": 42,
+ "hparams": {
+  "n_segments": 700,
+  "n_estimators": 493,
+  "max_depth": 11,
+  "min_samples_leaf": 1
+ },
+ "n_train_frames": 1701,
+ "n_superpixels_train": 1154333
+}

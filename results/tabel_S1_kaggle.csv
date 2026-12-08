@@ -1,0 +1,5 @@
+model,Kaggle E1,Kaggle S1,S1−E1,S1 vs E1
+unet-r18_scratch,0.313 ± 0.142,0.352 ± 0.037,+0.039 ± 0.109,tidak konklusif
+unet-r18_imagenet,0.462 ± 0.036,0.420 ± 0.007,-0.042 ± 0.043,tidak konklusif
+unet-r18_byol,0.344 ± 0.074,0.318 ± 0.030,-0.026 ± 0.047,tidak konklusif
+dinov2-s_frozen,0.580 ± 0.013,0.570 ± 0.058,-0.010 ± 0.047,tidak konklusif

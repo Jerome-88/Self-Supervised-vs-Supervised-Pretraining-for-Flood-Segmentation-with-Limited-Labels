@@ -1,0 +1,20 @@
+*.zip
+Flood Amateur Video for Semantic Segmentation Dataset/
+Flood Area Segmentation faizalkarim/
+data/processed/parepare/
+data/processed/kaggle290/
+data/processed/rf_features/
+checkpoints/
+logs/tuning/optuna.db
+results/app/*.pt
+__pycache__/
+.ipynb_checkpoints/
+backup/
+~$*
+*.tmp
+
+# tidak ikut ke GitHub
+PRD*.md
+Laporan*.docx
+logs/run_*.log
+logs/*.stdout.txt

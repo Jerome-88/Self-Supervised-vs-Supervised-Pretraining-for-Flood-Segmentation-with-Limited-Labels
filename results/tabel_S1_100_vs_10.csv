@@ -1,0 +1,9 @@
+model,versi,d_f0,d_f1,d_f2,mean d,std d,kesimpulan
+unet-r18_scratch,S1,-0.018,0.039,0.052,0.024,0.037,tidak konklusif
+unet-r18_scratch,E1,-0.078,0.001,0.054,-0.007,0.066,tidak konklusif
+unet-r18_imagenet,S1,0.0,0.012,0.009,0.007,0.006,lebih baik
+unet-r18_imagenet,E1,-0.017,-0.025,0.04,-0.001,0.035,tidak konklusif
+unet-r18_byol,S1,0.023,0.028,0.019,0.023,0.004,lebih baik
+unet-r18_byol,E1,-0.003,0.048,0.039,0.028,0.027,tidak konklusif
+dinov2-s_frozen,S1,-0.001,0.008,0.009,0.005,0.005,tidak konklusif
+dinov2-s_frozen,E1,-0.029,0.016,-0.03,-0.014,0.026,tidak konklusif
